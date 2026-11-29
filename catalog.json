@@ -115,35 +115,20 @@
   },
   {
     "name":          "pave-plan",
-    "title":         "Мощение",
-    "version":       "1.0.2",
-    "description":   "Раскладка тротуарной плитки по контуру: схемы мощения, цветовые узоры, ведомости количества плиток. Кисточка для перекраски отдельных плиток.",
+    "title":         "Покрытия",
+    "version":       "1.1.0",
+    "description":   "Покрытия площадок: раскладка тротуарной плитки по контуру и вдоль линии, схемы и цветовые узоры, ведомости плитки (Мощение); чертежи узлов дорожной одежды, сводная таблица и ведомость конструкций (Детали покрытий).",
     "author":        "Yaroslav I. Abramov",
-    "tpm_url":       "https://github.com/Y-Abramov/PavePlan/releases/download/v1.0.2/PavePlan-1.0.2.tpm",
-    "tpm_sha256":    "af31b28671ddc49e6eed8c92918655627de9f6955c64cc8a0d115839018c9e8d",
+    "tpm_url":       "https://github.com/Y-Abramov/PavePlan/releases/download/v1.1.0/Pokrytiya-1.1.0.tpm",
+    "tpm_sha256":    "db39db40e8aaab67bad20b22e1e04fa845d8f788ae2b9cc482d17b9fd654ae2f",
     "help_url":      "https://abrmove.ru/modules/pave-plan/",
-    "min_version":   "16.0.62.12",
+    "min_version":   "16.0.66.1",
     "compatibility": [
       "Топоматик Robur — Автомобильные дороги",
       "Топоматик Robur — Изыскания",
       "Топоматик Robur — Железные дороги",
       "Топоматик Robur — Искусственные сооружения",
       "Топоматик Robur — Инженерные сети",
-      "Топоматик Robur — Генеральные планы"
-    ]
-  },
-  {
-    "name":          "pave-detail",
-    "title":         "Детали покрытий",
-    "version":       "1.0.0",
-    "description":   "Чертежи узлов дорожной одежды по регионам площадки: разрез со штриховками, экспликация, ведомость состава конструкций.",
-    "author":        "Yaroslav I. Abramov",
-    "tpm_url":       "https://github.com/Y-Abramov/PaveDetail/releases/download/v1.0.0/PaveDetail-1.0.0.tpm",
-    "tpm_sha256":    "a9afe873f95249521331f202897bbc1ba8cabba8cb0adc09e03c7e7ac6cc18ca",
-    "help_url":      "https://abrmove.ru/modules/pave-detail/",
-    "min_version":   "16.0.62.12",
-    "compatibility": [
-      "Топоматик Robur — Автомобильные дороги",
       "Топоматик Robur — Генеральные планы"
     ]
   },
